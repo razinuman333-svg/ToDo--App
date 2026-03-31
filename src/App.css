@@ -1,38 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+* {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.Heading {
+  color: #ffffff;
+  font-size: 3.5rem;          /* Makes it big and impactful */
+  font-weight: 800;          /* Extra bold for that 'Grit' feel */
+  text-transform: uppercase; /* All caps looks more like a brand */
+  letter-spacing: 4px;       /* Spreads the letters for a premium look */
+  margin-bottom: 20px;       /* Space between title and your Wrapper */
+  text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.3); /* Adds depth */
+  
+  /* Optional: Gradient Text Effect */
+  background: linear-gradient(to right, #ffffff, #a5a5a5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+Heading::first-letter {
+  color: #00d2ff; /* A splash of bright blue on the 'G' */
+}
+body {
+  background: #f6fefe;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.EditDeleteBtns {
+  display: flex;
+  gap: 15px; /* Spacing between trash and edit icons */
+  align-items: center;
+}
+.EditDeleteBtns button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #ff6b6b; /* Reddish for delete */
+  transition: opacity 0.2s;
+}
+.EditDeleteBtns button:hover {
+  opacity: 0.7;
+}
+.TodoItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1); /* Subtle white overlay */
+  backdrop-filter: blur(5px); /* Softens the background */
+  padding: 12px 18px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+
+}
+.TodoItem:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px); /* Slight lift effect */
+}
+
 .App {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+  color: #fff;
+  margin-bottom: 0.5rem;
+  font-size: 1.75rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.Wrapper {
+  background: #033eff;
+  margin-top: 5rem;
+  padding: 2rem;
+  border-radius: 5px;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.UlContainer {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+.TodoForm {
+   display: flex;
+  gap: 10px;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  margin-bottom: 20px;
+}
+.TodoText {
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: capitalize;
+  flex-grow: 1;
+}
+.TodoInput {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #fff;
   color: white;
+  font-size: 1.1rem;
+  font-family: inherit;
+  outline: none;
+  width: 80%;
+  padding-bottom: 2px;
 }
 
-.App-link {
-  color: #61dafb;
+.TodoInput:focus {
+  border-color: #646cff;
+  box-shadow: 0 0 8px rgba(100, 108, 255, 0.2);
+}
+.Addbutton {
+  padding: 12px 20px;
+  background-color: #646cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+.Addbutton:hover {
+  background-color: #535bf2;
+}
+.Addbutton:active {
+  transform: scale(0.95);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.Todo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #8758ff;
+  color: #fff;
+  padding: 0.75rem 1rem;
+  border-radius: 5px;
+  margin-bottom: 1rem;
 }
+
+.fa-trash {
+  margin-left: 0.75rem;
+}
+
+.incompleted {
+  color: #fff;
+  cursor: pointer;
+}
+
+.completed {
+  color: #c5aeff;
+  text-decoration: line-through;
+  cursor: pointer;
+}
+
+.edit-icon,
+.delete-icon {
+  cursor: pointer;
+}
+ 
